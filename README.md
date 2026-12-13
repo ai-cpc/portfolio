@@ -1,0 +1,64 @@
+# Даниил Смирнов · Портфолио
+
+**Performance Marketing · SEO / GEO / AEO · AI-автоматизация · Юнит-экономика**
+
+20 лет в digital, 10+ лет в performance. Управлял рекламными бюджетами до 5 млн ₽/мес (RU) и до 20 000 €/мес (EU). Строю маркетинг с нуля, считаю экономику, автоматизирую через AI.
+
+📫 **[Telegram](https://t.me/smirnov_advertising)** · 🌐 **[ai-cpc.ru](https://ai-cpc.ru/)** · 💼 **[hh.ru](#)** · 📧 **workdanka1@yandex.ru**
+
+---
+
+## Ключевые результаты в цифрах
+
+| Проект | Ниша | Результат |
+|---|---|---|
+| **GroupPrice** | E-commerce, 2 млн+ SKU | ROAS **15×**, выручка **45 млн ₽/мес**, ДРР **6,67%** |
+| **Kings-Palace** | Hospitality, Чехия | GBV **×100** (10k→1M €), ROAS **5000%**, ДРР **2%** |
+| **Новый Петергоф 4★** | Hospitality | ROAS **×19,9**, выручка **2,3 млн ₽/мес**, ДРР **5%** |
+| **Слетать.ру** | TravelTech | **486 000** комбинаций, **93 000+** страниц, **30 000+** ключей |
+| **Lapsi** | Premium Retail | Заказы **500→1 000/мес**, CPO **−30%** |
+| **Дваслона** | Агентство, 15 проектов | **+5 000** лидов/мес, CPC/CPL **−3×**, **4 млн ₽** доп. прибыли |
+| **AI-маркетинг** | MarTech | **20,5 млрд** токенов, **Performance BOSS OS** |
+
+---
+
+## Навигация по кейсам
+
+| # | Кейс | Что внутри |
+|---|---|---|
+| 01 | [Performance: Яндекс Директ + VK Реклама](./01-performance-yandex-vk/) | Тестовое задание: стратегия запуска, масштабирование, расчётная модель, кейсы |
+| 02 | [SEO / GEO / AEO: GroupPrice](./02-seo-geo-aeo-groupprice/) | Методология на примере каталога 2 млн+ SKU (зимние сапоги) |
+| 03 | [SEO / GEO / AEO: ZOOOPT + Järvi](./03-seo-geo-aeo-zooopt/) | Стратегия для зоотоваров: от спроса до AI-ответов |
+| 04 | [Avito + юнит-экономика: TKANI ITALII](./04-avito-tkani-italii/) | Предпродажный план: 16 городов, 66 объявлений, API-прогоны |
+| 05 | [Hotel Digital Strategy](./05-hotel-digital-strategy/) | Комплексная стратегия для отелей: SEO, OTA, CRM, CRO, MICE |
+| 06 | [Local Business: Ижора-Автосервис + GoodZone](./06-local-business-izhora/) | Комплексное сопровождение автосервиса и автомоек |
+| 07 | [Legal & Migration: MARSHALL & SLIM](./07-legal-migration-marshall-slim/) | Коммерческое предложение: SEO/GEO/AEO для юруслуг |
+| 08 | [AI-маркетинг: кейсы](./08-ai-marketing-cases/) | Performance BOSS OS, мультиагентные системы, ChatGPT |
+
+---
+
+## Стек и компетенции
+
+**SEO/GEO/AEO:** технический аудит, семантика, programmatic SEO, PIM, фиды, AI Search (Алиса AI, Google AI Overviews, ChatGPT Search, Bing AI, Perplexity)  
+**AI/Data:** Python, SQL, PostgreSQL, ETL, RAG, MCP, OpenAI, Yandex AI Studio, GitHub Actions, CI/CD  
+**Performance:** Яндекс Директ, VK Ads, Google Ads, Meta Ads, Avito, ЦИАН, Criteo, eLama  
+**Аналитика:** Метрика, GA4, GTM, Calltouch, сквозная аналитика, Unit-экономика  
+**MarTech:** собственная платформа **Performance BOSS OS**
+
+---
+
+## О подходе
+
+Оцениваю рекламу не по кликам и не по заявкам, а по **стоимости качественного обращения, продажам и экономике бизнеса**. Все решения о росте бюджета — только на измеряемом результате.
+
+В кейсах **честно разделяю**: что подтверждено, что является методологией, а что — сценарной моделью. Где данных нет — так и пишу.
+
+---
+
+## Контакты
+
+- **Telegram:** [@smirnov_advertising](https://t.me/smirnov_advertising)
+- **Сайт:** [ai-cpc.ru](https://ai-cpc.ru/)
+- **Email:** workdanka1@yandex.ru
+- **Телефон:** +7 (953) 174-78-20
+- **MAX:** [профиль](https://max.ru/u/f9LHodD0cOL6IToEXafxnDu8WcH0tw-1R9Cx09jvgEKaLT4csXC2cYe6hT0)

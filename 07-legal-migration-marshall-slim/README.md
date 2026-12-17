@@ -1,5 +1,7 @@
 # 07 · Legal & Migration: MARSHALL & SLIM
 
+> **Специализация:** Международный маркетинг · юридические услуги · SEO / GEO / AEO
+
 **Тип материала:** персональное коммерческое предложение  
 **Роль:** Digital & Performance Engineering · SEO / GEO / AEO  
 **Дата:** декабрь 2026  

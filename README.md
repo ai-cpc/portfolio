@@ -24,7 +24,7 @@
 
 ## Навигация по кейсам
 
-Девять материалов: практический опыт, стратегии, расчётные модели и инженерные решения. В каждом разделе — специализация, подробная методика и доступные исходные материалы.
+Пятнадцать материалов: практический опыт, стратегии, расчётные модели и инженерные решения. В каждом разделе — специализация, подробная методика и доступные исходные материалы.
 
 | # | Кейс | Что внутри |
 |---|---|---|
@@ -37,6 +37,12 @@
 | 07 | [Legal & Migration: MARSHALL & SLIM](./07-legal-migration-marshall-slim/) | Коммерческое предложение: SEO/GEO/AEO для юруслуг |
 | 08 | [AI-маркетинг: кейсы](./08-ai-marketing-cases/) | Performance BOSS OS, мультиагентные системы, ChatGPT |
 | 09 | [EdTech Performance: качество трафика и AI-автоматизация](./09-edtech-performance/) | Онлайн-школа №1: опыт 3 млн ₽; модель 5 млн ₽ / 80 городов, CPL ≤ 500 ₽, CAC ≤ 5 000 ₽, API Директа, Метрики и VK Ads |
+| 10 | [Country of Origin Information Report: LegalTech USA](./10-coi-legaltech-usa/) | Опубликованный SEO/PWA-прототип, AI Research, Lighthouse 100/100/100 по Submission Pack |
+| 11 | [БОР 812: Event Marketing](./11-bor812-event-marketing/) | Модель 284 мест, 17,96 млн ₽ выручки, CPO 5 000 ₽, безубыточность |
+| 12 | [Mriya Resort & SPA: Medical Marketing](./12-mriya-medical-hospitality/) | Модель 80% загрузки, 211 броней, ROAS 10×, чувствительность к марже |
+| 13 | [Слетать.ру: TravelTech / Programmatic SEO](./13-sletat-traveltech-seo/) | Около 486 тыс. комбинаций, 5 250 роутов, стратегия для 93 754 отелей |
+| 14 | [Достаевский: PPC Audit & Media Buying](./14-dostaevsky-performance-audit/) | 148 кампаний, 4,95 млн ₽ расходов с соцсетями, потенциал ≈398 тыс. ₽/мес |
+| 15 | [Minecraft Rating: Programmatic SEO](./15-minecraft-rating-programmatic-seo/) | Около 1 млн запросов и 1 000 ТЗ по описанию автора; примеры контентного производства |
 
 ---
 

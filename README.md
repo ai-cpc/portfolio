@@ -34,6 +34,7 @@
 | 06 | [Local Business: Ижора-Автосервис + GoodZone](./06-local-business-izhora/) | Комплексное сопровождение автосервиса и автомоек |
 | 07 | [Legal & Migration: MARSHALL & SLIM](./07-legal-migration-marshall-slim/) | Коммерческое предложение: SEO/GEO/AEO для юруслуг |
 | 08 | [AI-маркетинг: кейсы](./08-ai-marketing-cases/) | Performance BOSS OS, мультиагентные системы, ChatGPT |
+| 09 | [EdTech Performance: качество трафика и AI-автоматизация](./09-edtech-performance/) | Онлайн-школа №1: опыт 3 млн ₽; модель 5 млн ₽ / 80 городов, CPL ≤ 500 ₽, CAC ≤ 5 000 ₽, API Директа, Метрики и VK Ads |
 
 ---
 

@@ -1,5 +1,7 @@
 # 08 · AI-маркетинг: кейсы и инфраструктура
 
+> **Специализация:** MarTech · мультиагентные системы · API / Data Engineering
+
 **Тип материала:** сводный раздел по AI-маркетингу  
 **Роль:** AI Marketing · Performance · SEO / GEO / AEO · AI Engineering  
 **Дата:** декабрь 2026  

@@ -10,12 +10,14 @@
 
 ## Быстрый выбор по компетенциям
 
-- **Performance / PPC:** [01](./01-performance-yandex-vk/), [09](./09-edtech-performance/), [14](./14-dostaevsky-performance-audit/), [18](./18-performance-profit-growth-engine/).
+- **Performance / PPC:** [01](./01-performance-yandex-vk/), [09](./09-edtech-performance/), [14](./14-dostaevsky-performance-audit/), [18](./18-performance-profit-growth-engine/), [19](./19-gali-leo-growth-engine/).
 - **SEO / GEO / AEO:** [02](./02-seo-geo-aeo-groupprice/), [03](./03-seo-geo-aeo-zooopt/), [07](./07-legal-migration-marshall-slim/), [13](./13-sletat-traveltech-seo/), [15](./15-minecraft-rating-programmatic-seo/).
-- **AI / Data / Engineering:** [08](./08-ai-marketing-cases/), [10](./10-coi-legaltech-usa/), [18](./18-performance-profit-growth-engine/).
-- **Коммерческие стратегии:** [04](./04-avito-tkani-italii/), [05](./05-hotel-digital-strategy/), [06](./06-local-business-izhora/), [11](./11-bor812-event-marketing/), [12](./12-mriya-medical-hospitality/), [16](./16-radio-record-showgogo/), [17](./17-agalarovrest-restaurant-growth/).
+- **AI / Data / Engineering:** [08](./08-ai-marketing-cases/), [10](./10-coi-legaltech-usa/), [18](./18-performance-profit-growth-engine/), [19](./19-gali-leo-growth-engine/).
+- **Коммерческие стратегии:** [04](./04-avito-tkani-italii/), [05](./05-hotel-digital-strategy/), [06](./06-local-business-izhora/), [11](./11-bor812-event-marketing/), [12](./12-mriya-medical-hospitality/), [16](./16-radio-record-showgogo/), [17](./17-agalarovrest-restaurant-growth/), [19](./19-gali-leo-growth-engine/).
 
-**Новый кейс:** [Microfinance / FinTech — рабочая модель XLSX](./18-performance-profit-growth-engine/profit-growth-engine.xlsx). 21 лист, 211 стресс-сценариев, модель +10% заказов при дополнительном бюджете 7 700 ₽. Прогноз, не фактический результат.
+**Предыдущий кейс:** [Microfinance / FinTech — рабочая модель XLSX](./18-performance-profit-growth-engine/profit-growth-engine.xlsx). 21 лист, 211 стресс-сценариев, модель +10% заказов при дополнительном бюджете 7 700 ₽. Прогноз, не фактический результат.
+
+**Новый кейс:** [GALI-LEO — ConstructionTech & AI Growth Engine](./19-gali-leo-growth-engine/). Стратегия масштабирования парка с 9 до 60 машин, Performance, AI Automation и сквозная экономика.
 
 ## Ключевые результаты в цифрах
 
@@ -33,7 +35,7 @@
 
 ## Навигация по кейсам
 
-Восемнадцать материалов: практический опыт, стратегии, расчётные модели и инженерные решения. В каждом разделе — специализация, подробная методика и доступные исходные материалы.
+Девятнадцать материалов: практический опыт, стратегии, расчётные модели и инженерные решения. В каждом разделе — специализация, подробная методика и доступные исходные материалы.
 
 | # | Кейс | Что внутри |
 |---|---|---|
@@ -55,6 +57,7 @@
 | 16 | [Radio Record × ShowGoGo: Pirate Station / Entertainment & Ticketing](./16-radio-record-showgogo/) | 6 000 мест, 5 400 билетов, 900 тыс. ₽ медиаплан, 12,6 млн ₽ сценарий оборота, CRM 180 тыс. email, server-side атрибуция |
 | 17 | [AGALAROVREST: International Restaurant Performance](./17-agalarovrest-restaurant-growth/) | Forte Bello, Beerbaşa Parliament, BeerVillage, Shore House Baku; 350–450 тыс. ₽ пилот, 16–25 тыс. AZN/мес, RevPASH, CRM/POS |
 | 18 | [Microfinance / FinTech: Performance & Profit Growth Engine](./18-performance-profit-growth-engine/) | VK + Директ, MILP, +10% заказов при 7 700 ₽ доп. бюджета, 211 стресс-сценариев, XLSX |
+| 19 | [GALI-LEO: ConstructionTech, Performance & AI Growth Engine](./19-gali-leo-growth-engine/) | Стратегия 9→60 машин, ROAS 5× как цель, AI-агенты, 90-дневный план, PDF |
 
 ---
 
@@ -67,6 +70,8 @@
 - [marshall-slim-cp.pdf](./07-legal-migration-marshall-slim/marshall-slim-cp.pdf)
 - [EdTech_Performance_Daniil_Smirnov_v2.pdf](./09-edtech-performance/EdTech_Performance_Daniil_Smirnov_v2.pdf)
 - [profit-growth-engine.xlsx](./18-performance-profit-growth-engine/profit-growth-engine.xlsx)
+
+- [GALI-LEO Growth Engine 2027.pdf](./19-gali-leo-growth-engine/GALI-LEO_Growth_Engine_2027.pdf)
 
 ## Стек и компетенции
 

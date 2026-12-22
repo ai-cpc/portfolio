@@ -122,3 +122,5 @@
 [Папка Minecraft Rating — общие ТЗ, пример ключей и пример результата](https://drive.google.com/drive/folders/1S8xiZAUnm2UU7TQ6B8Cqiy4Xf8sBJoLr).
 
 Оригиналы в Drive. Доступ внешнего посетителя не проверен. [Назад в портфолио](../).
+
+[Вернуться к портфолио](../README.md)

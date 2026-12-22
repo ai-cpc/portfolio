@@ -388,3 +388,5 @@ flowchart TD
 | 15 | [Minecraft Rating](../15-minecraft-rating-programmatic-seo/) |
 
 [Главная страница портфолио](../) · [AI-CPC](https://ai-cpc.ru/) · [Telegram](https://t.me/smirnov_advertising)
+
+[Вернуться к портфолио](../README.md)

@@ -43,7 +43,7 @@
 | 13 | [Слетать.ру: TravelTech / Programmatic SEO](./13-sletat-traveltech-seo/) | Около 486 тыс. комбинаций, 5 250 роутов, стратегия для 93 754 отелей |
 | 14 | [Достаевский: PPC Audit & Media Buying](./14-dostaevsky-performance-audit/) | 148 кампаний, 4,95 млн ₽ расходов с соцсетями, потенциал ≈398 тыс. ₽/мес |
 | 15 | [Minecraft Rating: Programmatic SEO](./15-minecraft-rating-programmatic-seo/) | Около 1 млн запросов и 1 000 ТЗ по описанию автора; примеры контентного производства |
-| 16 | [Radio Record × Шоугого: Event Performance & CRM](./16-radio-record-showgogo/) | Пиратская станция: медиаплан 900 тыс. ₽, 10 недель, аудит атрибуции, CRM и incrementality |
+| 16 | [Radio Record × ShowGoGo: Pirate Station / Entertainment & Ticketing](./16-radio-record-showgogo/) | 6 000 мест, 5 400 билетов, 900 тыс. ₽ медиаплан, 12,6 млн ₽ сценарий оборота, CRM 180 тыс. email, server-side атрибуция |
 
 ---
 

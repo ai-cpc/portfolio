@@ -384,3 +384,5 @@ Research → Red Team → Blue Team → Release Recheck
 ## Файлы
 
 - [marshall-slim-v10.pdf](./marshall-slim-v10.pdf) — полный документ (12 страниц, 8 этапов методологии, расчётная экономика, технический паспорт)
+
+[Вернуться к портфолио](../README.md)

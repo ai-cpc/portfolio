@@ -124,3 +124,5 @@ LinkedIn — профессиональная аудитория; Facebook — �
 - [Distribution Plan](https://ai-cpc.ru/test/docs/distribution-plan.md)
 
 Основание: исходный README и Submission Pack проекта. [Назад в портфолио](../).
+
+[Вернуться к портфолио](../README.md)

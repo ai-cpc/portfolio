@@ -24,7 +24,7 @@
 
 ## Навигация по кейсам
 
-Семнадцать материалов: практический опыт, стратегии, расчётные модели и инженерные решения. В каждом разделе — специализация, подробная методика и доступные исходные материалы.
+Восемнадцать материалов: практический опыт, стратегии, расчётные модели и инженерные решения. В каждом разделе — специализация, подробная методика и доступные исходные материалы.
 
 | # | Кейс | Что внутри |
 |---|---|---|
@@ -45,6 +45,7 @@
 | 15 | [Minecraft Rating: Programmatic SEO](./15-minecraft-rating-programmatic-seo/) | Около 1 млн запросов и 1 000 ТЗ по описанию автора; примеры контентного производства |
 | 16 | [Radio Record × ShowGoGo: Pirate Station / Entertainment & Ticketing](./16-radio-record-showgogo/) | 6 000 мест, 5 400 билетов, 900 тыс. ₽ медиаплан, 12,6 млн ₽ сценарий оборота, CRM 180 тыс. email, server-side атрибуция |
 | 17 | [AGALAROVREST: International Restaurant Performance](./17-agalarovrest-restaurant-growth/) | Forte Bello, Beerbaşa Parliament, BeerVillage, Shore House Baku; 350–450 тыс. ₽ пилот, 16–25 тыс. AZN/мес, RevPASH, CRM/POS |
+| 18 | [Performance Marketing: Profit & Growth Engine](./18-performance-profit-growth-engine/) | VK + Директ, MILP, +10% заказов при 7 700 ₽ доп. бюджета, 211 стресс-сценариев, XLSX |
 
 ---
 

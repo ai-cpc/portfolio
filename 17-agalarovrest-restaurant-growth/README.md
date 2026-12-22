@@ -201,3 +201,5 @@ flowchart LR
 **Компетенции:** HoReCa, Hospitality, Multi-location PPC, Local Search, Destination Marketing, Revenue Management, CRM/POS, Offline Conversions, Attribution Engineering, Incrementality, Unit Economics.
 
 [Назад в портфолио](../)
+
+[Вернуться к портфолио](../README.md)

@@ -4,7 +4,7 @@
 
 20 лет в digital, 10+ лет в performance. Управлял рекламными бюджетами до 5 млн ₽/мес (RU) и до 20 000 €/мес (EU). Строю маркетинг с нуля, считаю экономику, автоматизирую через AI.
 
-📫 **[Telegram](https://t.me/smirnov_advertising)** · 🌐 **[ai-cpc.ru](https://ai-cpc.ru/)** · 💼 **[hh.ru](#)** · 📧 **workdanka1@yandex.ru**
+📫 **[Telegram](https://t.me/smirnov_advertising)** · 🌐 **[ai-cpc.ru](https://ai-cpc.ru/)** · 📧 **workdanka1@yandex.ru**
 
 ---
 
@@ -15,7 +15,7 @@
 - **AI / Data / Engineering:** [08](./08-ai-marketing-cases/), [10](./10-coi-legaltech-usa/), [18](./18-performance-profit-growth-engine/).
 - **Коммерческие стратегии:** [04](./04-avito-tkani-italii/), [05](./05-hotel-digital-strategy/), [06](./06-local-business-izhora/), [11](./11-bor812-event-marketing/), [12](./12-mriya-medical-hospitality/), [16](./16-radio-record-showgogo/), [17](./17-agalarovrest-restaurant-growth/).
 
-**Новый кейс:** [Profit & Growth Engine — рабочая модель XLSX](./18-performance-profit-growth-engine/profit-growth-engine.xlsx). 21 лист, 211 стресс-сценариев, модель +10% заказов при дополнительном бюджете 7 700 ₽. Прогноз, не фактический результат.
+**Новый кейс:** [Microfinance / FinTech — рабочая модель XLSX](./18-performance-profit-growth-engine/profit-growth-engine.xlsx). 21 лист, 211 стресс-сценариев, модель +10% заказов при дополнительном бюджете 7 700 ₽. Прогноз, не фактический результат.
 
 ## Ключевые результаты в цифрах
 
@@ -54,7 +54,7 @@
 | 15 | [Minecraft Rating: Programmatic SEO](./15-minecraft-rating-programmatic-seo/) | Около 1 млн запросов и 1 000 ТЗ по описанию автора; примеры контентного производства |
 | 16 | [Radio Record × ShowGoGo: Pirate Station / Entertainment & Ticketing](./16-radio-record-showgogo/) | 6 000 мест, 5 400 билетов, 900 тыс. ₽ медиаплан, 12,6 млн ₽ сценарий оборота, CRM 180 тыс. email, server-side атрибуция |
 | 17 | [AGALAROVREST: International Restaurant Performance](./17-agalarovrest-restaurant-growth/) | Forte Bello, Beerbaşa Parliament, BeerVillage, Shore House Baku; 350–450 тыс. ₽ пилот, 16–25 тыс. AZN/мес, RevPASH, CRM/POS |
-| 18 | [Performance Marketing: Profit & Growth Engine](./18-performance-profit-growth-engine/) | VK + Директ, MILP, +10% заказов при 7 700 ₽ доп. бюджета, 211 стресс-сценариев, XLSX |
+| 18 | [Microfinance / FinTech: Performance & Profit Growth Engine](./18-performance-profit-growth-engine/) | VK + Директ, MILP, +10% заказов при 7 700 ₽ доп. бюджета, 211 стресс-сценариев, XLSX |
 
 ---
 

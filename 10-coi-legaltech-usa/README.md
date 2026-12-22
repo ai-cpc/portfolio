@@ -1,5 +1,9 @@
 # 10 · Country of Origin Information Report | LegalTech USA
 
+[← Все кейсы](../README.md) · **Кейс 10 / 18**
+
+**Кратко:** LegalTech: исследовательский контент, SEO/PWA и опубликованный прототип.
+
 > **Специализация:** International B2B · AI Research · SEO · LegalTech · PWA
 
 **Тип материала:** выполненное тестовое задание, опубликованный прототип  

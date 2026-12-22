@@ -1,5 +1,9 @@
 # 16 · RADIO RECORD × SHOWGOGO | Entertainment, Festival & Ticketing Marketing
 
+[← Все кейсы](../README.md) · **Кейс 16 / 18**
+
+**Кратко:** Медиаплан фестиваля, билетная экономика, CRM и server-side атрибуция.
+
 > **Специализация:** Event Marketing · Performance · Media Buying · Ticketing Analytics · CRM · Revenue Management · MarTech · Incrementality
 
 **Автор:** Даниил Смирнов  

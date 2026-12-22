@@ -8,6 +8,15 @@
 
 ---
 
+## Быстрый выбор по компетенциям
+
+- **Performance / PPC:** [01](./01-performance-yandex-vk/), [09](./09-edtech-performance/), [14](./14-dostaevsky-performance-audit/), [18](./18-performance-profit-growth-engine/).
+- **SEO / GEO / AEO:** [02](./02-seo-geo-aeo-groupprice/), [03](./03-seo-geo-aeo-zooopt/), [07](./07-legal-migration-marshall-slim/), [13](./13-sletat-traveltech-seo/), [15](./15-minecraft-rating-programmatic-seo/).
+- **AI / Data / Engineering:** [08](./08-ai-marketing-cases/), [10](./10-coi-legaltech-usa/), [18](./18-performance-profit-growth-engine/).
+- **Коммерческие стратегии:** [04](./04-avito-tkani-italii/), [05](./05-hotel-digital-strategy/), [06](./06-local-business-izhora/), [11](./11-bor812-event-marketing/), [12](./12-mriya-medical-hospitality/), [16](./16-radio-record-showgogo/), [17](./17-agalarovrest-restaurant-growth/).
+
+**Новый кейс:** [Profit & Growth Engine — рабочая модель XLSX](./18-performance-profit-growth-engine/profit-growth-engine.xlsx). 21 лист, 211 стресс-сценариев, модель +10% заказов при дополнительном бюджете 7 700 ₽. Прогноз, не фактический результат.
+
 ## Ключевые результаты в цифрах
 
 | Проект | Ниша | Результат |
@@ -48,6 +57,16 @@
 | 18 | [Performance Marketing: Profit & Growth Engine](./18-performance-profit-growth-engine/) | VK + Директ, MILP, +10% заказов при 7 700 ₽ доп. бюджета, 211 стресс-сценариев, XLSX |
 
 ---
+
+## Материалы для скачивания
+
+- [performance-test.pdf](./01-performance-yandex-vk/performance-test.pdf)
+- [marshall-slim-v10.pdf](./02-seo-geo-aeo-groupprice/marshall-slim-v10.pdf)
+- [tkani-strategy.pdf](./04-avito-tkani-italii/tkani-strategy.pdf)
+- [hotel-digital-v3.2.pdf](./05-hotel-digital-strategy/hotel-digital-v3.2.pdf)
+- [marshall-slim-cp.pdf](./07-legal-migration-marshall-slim/marshall-slim-cp.pdf)
+- [EdTech_Performance_Daniil_Smirnov_v2.pdf](./09-edtech-performance/EdTech_Performance_Daniil_Smirnov_v2.pdf)
+- [profit-growth-engine.xlsx](./18-performance-profit-growth-engine/profit-growth-engine.xlsx)
 
 ## Стек и компетенции
 

@@ -1,5 +1,9 @@
 # Performance Marketing — Profit & Growth Engine
 
+[← Все кейсы](../README.md) · **Кейс 18 / 18**
+
+**Кратко:** Оптимизация бюджета VK и Директа: MILP, +10% прогнозных заказов, 211 стресс-сценариев.
+
 **Даниил Смирнов · Performance / PPC / E-commerce / Unit Economics / AI-assisted analytics**
 
 ## 1. Контекст

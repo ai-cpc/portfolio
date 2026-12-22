@@ -1,5 +1,9 @@
 # 17 · AGALAROVREST | International Restaurant Performance & Revenue Growth
 
+[← Все кейсы](../README.md) · **Кейс 17 / 18**
+
+**Кратко:** Международная ресторанная стратегия: пилотные бюджеты, RevPASH, CRM/POS.
+
 **Forte Bello · Beerbaşa Parliament · BeerVillage by Beerbaşa · Shore House Baku / Sea Breeze**
 
 Москва · Баку · Nardaran · Buzovna / Mardakan

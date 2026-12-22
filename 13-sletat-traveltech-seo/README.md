@@ -139,3 +139,5 @@
 - [Сравнение быстрых ссылок и Роутов V2](https://docs.google.com/document/d/1O5Vv4yruCtgdHvVIQoF8AYqSwp1eu9c96ps1d0PZV6Y/edit)
 
 Публичный доступ к исходной папке указан в метаданных Drive. [Назад в портфолио](../).
+
+[Вернуться к портфолио](../README.md)
